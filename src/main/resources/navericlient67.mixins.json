@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.navericleint67aura.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "OutlineMixin",
+    "ColorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
