@@ -4,7 +4,8 @@
   "compatibilityLevel": "JAVA_21",
   "client": [
     "OutlineMixin",
-    "ColorMixin"
+    "ColorMixin",
+    "HitboxMixin"
   ],
   "injectors": {
     "defaultRequire": 1

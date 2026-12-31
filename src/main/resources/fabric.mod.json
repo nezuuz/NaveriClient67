@@ -3,7 +3,7 @@
   "id": "navericlient67",
   "version": "${version}",
   "name": "NaveriClient67",
-  "description": "Client utilities and player entity highlighting.",
+  "description": "Client utilities: player and mob highlighting, plus singleplayer hitbox and reach.",
   "authors": [
     "Me!"
   ],
